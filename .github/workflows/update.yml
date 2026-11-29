@@ -10,7 +10,12 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: TZ=Africa/Cairo python3 update.py
+      - run: |
+          for i in 1 2 3 4 5; do
+            TZ=Africa/Cairo python3 update.py && break
+            echo "attempt $i failed, retrying"; sleep 30
+          done
+          true
       - run: |
           git config user.name "stats-bot"
           git config user.email "stats-bot@users.noreply.github.com"
