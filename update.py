@@ -68,7 +68,7 @@ table{{width:100%;border-collapse:collapse}}td,th{{padding:6px;text-align:center
 <div class="w"><h1>📊 إحصائيات كومبيوتر ساينس بالعربي</h1><div class="sub">آخر تحديث: {now.strftime('%Y-%m-%d %H:%M')} (توقيت مصر) • أرقام عامة فقط</div>
 <div class="g">{card('#ff6b6b','▶️','مشتركين اليوتيوب',subs,'subs')}{card('#4d96ff','👁️','مشاهدات القناة (الكل)',chv,'ch_views')}{card('#2ec4b6','🎬','فيديوهات القناة',chn,'videos')}{card('#e5389b','👍','لايكات الفيديوهات',sum(v['likes'] for v in vids),'likes')}{card('#ffb703','💬','تعليقات الفيديوهات',sum(v['comments'] for v in vids),'comments')}{card('#a66cff','🙋','متابعين الصفحة',fol,'fb_followers')}{card('#ff9f1c','🔥','بيتكلموا عن الصفحة',talk,'fb_talking')}</div>
 <div class="box"><h2>🔥 أحدث الفيديوهات ومشاهداتها</h2>{rows}</div>
-<div class="box need"><h2>🔒 أرقام محتاجة تسجيل دخول (مش ظاهرة هنا)</h2><ul><li>مشاهدات وتفاعل ريلز وبوستات الفيسبوك (ريأكشنز، كومنتات، شير، وصول)</li><li>إنسايتس الصفحة: الوصول، الزوار، مصادر المتابعين</li><li>يوتيوب Studio: وقت المشاهدة، الانطباعات، نسبة النقر، الجمهور، الإيرادات</li><li>الشورتس: مفيش شورتس على القناة حاليا</li></ul></div>
+<div class="box need"><h2>🔒 أرقام محتاجة تسجيل دخول (مش ظاهرة هنا)</h2><ul><li>مشاهدات وتفاعل ريلز وبوستات الفيسبوك (ريأكشنز، كومنتات، شير، وصول)</li><li>إنسايتس الصفحة: الوصول، الزوار، مصادر المتابعين</li><li>يوتيوب Studio: وقت المشاهدة، الانطباعات، نسبة النقر، الجمهور، الإيرادات</li><li>الشورتس: تفاصيل أداء الشورتس محتاجة تسجيل دخول يوتيوب ستوديو</li></ul></div>
 <div class="box"><h2>🕒 سجل التحديثات</h2><table><tr><th>الوقت</th><th>مشتركين</th><th>مشاهدات</th><th>متابعين الصفحة</th></tr>{hrows}</table></div></div></html>'''
 open(H+'index.html','w',encoding='utf8').write(page)
 print(subs,tv,len(vids),fol,talk)
